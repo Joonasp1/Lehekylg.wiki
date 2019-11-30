@@ -1,10 +1,11 @@
-# Leheküld filmist "Pulp Fiction"
+# Lehekülg filmist "Pulp Fiction"
 ## Tiimiliikmed
 * Vallo Kask
 * Mark Erik Pani
 * Joonas Püks
 
 ## Mida tutvustab ja eesmärk
+Lehekülg tutvustab Quentin Tarantino filmi "Pulp Fiction", selle režissööri ja peaosatäitjaid. Leheküljel on videoklipid filmi kõige lõbusamatest ja põnevamatest kohtadest ning siit saab teada hulgaliselt uusi huvitavaid fakte filmi kohta. Kui külastad seda lehekülge, saad kindlasti hea tuju ja loodetavasti ka uusi teadmisi. 
 
 ## Tööjaotus
 * Vallo - Lehekülje teksti kirjutamine, piltide ja videote otsimine
