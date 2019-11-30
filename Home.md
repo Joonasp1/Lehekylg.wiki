@@ -15,3 +15,4 @@ Lehekülg tutvustab Quentin Tarantino filmi "Pulp Fiction", selle režissööri 
 ## Raskused ja õppetunnid
 * Ei saanud Herokust jagu ning ei suutnud projekti deployda, nii et kõik javascript, mis oli plaanitud või salvestatud, oli täiesti kasutu kuna see oli kirjutatud node.js-iga. Lihtsalt üks suur õppekogemus ja research, aga tulemust väga näidata ei ole.
 * Stressiga toimetulek kui isegi netist kopeeritud javascript ei funka normaalselt ja debugimine on palju keerulisem kui thonnys :D
+* See ülesanne aitas harjutada grupitööd giti ja githubi abil. Selle ülesande käigus sain aru miks need on nii populaarsed IT aladel.
