@@ -13,3 +13,4 @@ Lehekülg tutvustab Quentin Tarantino filmi "Pulp Fiction", selle režissööri 
 * Joonas - HTML ja CSS ülesehitus
 
 ## Raskused ja õppetunnid
+*Ei saanud Herokust jagu ning ei suutnud saiti deployda, nii et kõik javascript oli täiesti kasutu, kuna oli kirjutatud node.js-iga, lihtsalt üks suur õppekogemus ja research aga tulemust väga näidata ei ole
